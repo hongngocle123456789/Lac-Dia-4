@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Thinking Framework - Biokit Lạc Địa</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root{
+    --moss:#2e7d4f; --moss-deep:#1b5e3a;
+    --cream:#f9f5f0; --cream-warm:#f0e6d8;
+    --kraft:#d4bc8e; --amber:#e0a458; --terracotta:#d97757;
+    --water:#5a91a8;
+    --ink:#1f2a24; --paper:#fefcf8;
+  }
+  body{font-family:'Be Vietnam Pro', sans-serif; background:var(--paper); color:var(--ink);}
+  .font-display{font-family:'Fraunces', serif;}
+  .hero-bg{
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(46,125,79,0.1), transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(224,164,88,0.1), transparent 50%),
+      linear-gradient(180deg, var(--cream), var(--paper));
+  }
+  .card-shadow{box-shadow: 0 10px 40px -15px rgba(31,42,36,0.1);}
+  .reveal{opacity:0;transform:translateY(40px);transition:all 1s cubic-bezier(0.16,1,0.3,1)}
+  .reveal.in{opacity:1;transform:translateY(0)}
+  .step-connector {
+    position: absolute;
+    left: 50%;
+    width: 2px;
+    height: 60px;
+    background: var(--kraft);
+    transform: translateX(-50%);
+    top: -60px;
+    z-index: 0;
+  }
+</style>
+</head>
+<body class="hero-bg">
+
+<!-- Header -->
+<header class="py-20 px-6 md:px-16 text-center max-w-4xl mx-auto">
+  <div class="inline-block bg-moss-deep text-cream px-4 py-1 rounded-full text-xs font-semibold tracking-widest uppercase mb-6">Design Thinking Framework</div>
+  <h1 class="font-display text-4xl md:text-6xl font-light text-moss-deep leading-tight mb-6">
+    Approaching the <em class="italic text-amber-600">Biokit</em> with Design Thinking
+  </h1>
+  <p class="text-lg text-ink/70 max-w-2xl mx-auto">
+    A 5-step process to understand the cooperative's capacity, find the root cause, and design a practical, low-touch commercialization model.
+  </p>
+</header>
+
+<!-- 1. EMPATHIZE -->
+<section class="py-16 px-6 md:px-16 max-w-6xl mx-auto reveal relative">
+  <div class="text-center mb-12">
+    <div class="inline-block bg-terracotta text-white p-3 rounded-full mb-4">
+      <i class="fa-solid fa-heart text-2xl"></i>
+    </div>
+    <div class="text-terracotta font-semibold uppercase tracking-widest text-xs mb-3">Step 01</div>
+    <h2 class="font-display text-3xl md:text-4xl text-moss-deep font-light">Empathize</h2>
+    <p class="text-sm text-ink/60 mt-2 max-w-xl mx-auto">Understanding the business constraints of the Co-op and the emotional needs of the end-user.</p>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-8">
+    <div class="bg-white p-8 rounded-3xl card-shadow border-l-4 border-terracotta">
+      <h3 class="font-display text-xl text-moss-deep mb-4 flex items-center gap-2"><i class="fa-solid fa-people-roof text-terracotta"></i> The Client (Lạc Địa Co-op)</h3>
+      <ul class="space-y-3 text-sm text-ink/80">
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Resource Constraints:</strong> No marketing team, no capacity to handle B2C online operations or logistics.</li>
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Core Business:</strong> Coconut farming and Phú Lễ coconut nectar wine. Biokit is an add-on project.</li>
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>True Motivation:</strong> Stop locals from using pesticides to clear water hyacinth, creating piece-rate jobs for vulnerable communities.</li>
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Immediate Need:</strong> Needs "Quick-wins" to prove the model works and stop pesticide use immediately.</li>
+      </ul>
+    </div>
+    <div class="bg-white p-8 rounded-3xl card-shadow border-l-4 border-water">
+      <h3 class="font-display text-xl text-moss-deep mb-4 flex items-center gap-2"><i class="fa-solid fa-laptop text-water"></i> End-User (Zillennials)</h3>
+      <ul class="space-y-3 text-sm text-ink/80">
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Pains:</strong> New-job anxiety, unfamiliar workspace, high stress levels.</li>
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Needs:</strong> A "companion" for their desk, aesthetic decor, a daily mindfulness ritual.</li>
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Behavior:</strong> Loves sharing workplace aesthetics/desk setups on TikTok/Pinterest.</li>
+        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-moss mt-1 text-xs"></i> <strong>Expectations:</strong> Sustainable products with authentic storytelling.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 2. DEFINE -->
+<section class="py-20 px-6 md:px-16 max-w-5xl mx-auto reveal relative">
+  <div class="step-connector" style="background: var(--cream-warm);"></div>
+  <div class="text-center mb-12">
+    <div class="inline-block bg-amber-600 text-white p-3 rounded-full mb-4">
+      <i class="fa-solid fa-magnifying-glass text-2xl"></i>
+    </div>
+    <div class="text-amber-600 font-semibold uppercase tracking-widest text-xs mb-3">Step 02</div>
+    <h2 class="font-display text-3xl md:text-4xl text-moss-deep font-light">Define</h2>
+    <p class="text-sm text-ink/60 mt-2 max-w-xl mx-auto">Synthesizing insights to find the root cause of why the Biokit is not generating revenue.</p>
+  </div>
+
+  <div class="bg-moss-deep text-cream p-8 rounded-3xl card-shadow text-center mb-12">
+    <h3 class="font-display text-2xl font-light italic mb-2">Problem Statement</h3>
+    <p class="text-cream/80 max-w-3xl mx-auto text-sm">
+      How might we commercialize the Biokit to generate immediate revenue for Lạc Địa without requiring them to build a complex B2C online operation?
+    </p>
+  </div>
+
+  <!-- 5 Whys -->
+  <div class="bg-cream-warm p-8 md:p-10 rounded-3xl card-shadow">
+    <h3 class="font-display text-xl text-moss-deep mb-6 text-center">The 5-Whys Analysis (Finding the Root Cause)</h3>
+    <div class="space-y-4 relative before:absolute before:left-4 before:top-2 before:bottom-2 before:w-0.5 before:bg-amber-400/40">
+      <div class="relative pl-12">
+        <div class="absolute left-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs font-bold">1</div>
+        <p class="text-sm text-ink/80"><strong>Why</strong> is the Biokit not generating revenue? <br><span class="text-ink/60">→ Because there is no pricing, packaging, or sales channel.</span></p>
+      </div>
+      <div class="relative pl-12">
+        <div class="absolute left-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs font-bold">2</div>
+        <p class="text-sm text-ink/80"><strong>Why</strong> are there no sales channels? <br><span class="text-ink/60">→ Because R&D focused only on the product, and the Co-op lacks the staff to run B2C online sales.</span></p>
+      </div>
+      <div class="relative pl-12">
+        <div class="absolute left-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs font-bold">3</div>
+        <p class="text-sm text-ink/80"><strong>Why</strong> can't they hire staff for online sales? <br><span class="text-ink/60">→ Because Biokit is an add-on project with a tight 200M VND operational budget; their core resources are tied to wine and tours.</span></p>
+      </div>
+    </div>
+
+    <div class="mt-8 bg-terracotta/10 border-2 border-terracotta p-6 rounded-2xl">
+      <div class="flex items-start gap-3">
+        <i class="fa-solid fa-lightbulb text-terracotta text-2xl mt-1"></i>
+        <div>
+          <h4 class="font-display text-lg text-terracotta mb-1">Root Cause</h4>
+          <p class="text-sm text-ink/80">
+            There is a disconnect between an innovative ecological prototype and a low-capacity commercialization engine. The Co-op cannot sustain a complex new B2C online model. Therefore, the product needs a commercial model that is <strong>easy to run, low-touch, and familiar with what they have been using before</strong> (leveraging their existing B2B wine buyers, offline fairs, and eco-tours).
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. IDEATE -->
+<section class="py-20 px-6 md:px-16 bg-cream-warm reveal relative">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+      <div class="inline-block bg-moss text-white p-3 rounded-full mb-4">
+        <i class="fa-solid fa-lightbulb text-2xl"></i>
+      </div>
+      <div class="text-moss font-semibold uppercase tracking-widest text-xs mb-3">Step 03</div>
+      <h2 class="font-display text-3xl md:text-4xl text-moss-deep font-light">Ideate</h2>
+      <p class="text-sm text-ink/60 mt-2 max-w-xl mx-auto">Evaluating potential solutions using the Action Priority Matrix (Impact vs. Effort).</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Quick Wins -->
+      <div class="bg-white p-6 rounded-2xl card-shadow border-t-4 border-moss">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="font-display text-lg text-moss-deep">Quick Wins</h3>
+          <span class="text-xs bg-moss/10 text-moss px-2 py-1 rounded-full font-semibold">High Impact · Low Effort</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink/70">
+          <li class="flex items-start gap-2"><i class="fa-solid fa-store text-moss mt-1"></i> <strong>Sell at Market Fairs:</strong> Get direct feedback, generate immediate cash flow.</li>
+          <li class="flex items-start gap-2"><i class="fa-solid fa-wine-glass text-moss mt-1"></i> <strong>Bundle with Phú Lễ Wine:</strong> Leverage existing B2B wine buyers to cross-sell the Biokit.</li>
+        </ul>
+      </div>
+
+      <!-- Major Projects -->
+      <div class="bg-white p-6 rounded-2xl card-shadow border-t-4 border-amber-600">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="font-display text-lg text-moss-deep">Major Projects</h3>
+          <span class="text-xs bg-amber-600/10 text-amber-700 px-2 py-1 rounded-full font-semibold">High Impact · High Effort</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink/70">
+          <li class="flex items-start gap-2"><i class="fa-solid fa-building text-amber-600 mt-1"></i> <strong>B2B Corporate Onboarding Gifts:</strong> Sell bulk to HRs. Packaging has QR to TikTok/Fair. Drives UGC and offline traffic.</li>
+          <li class="flex items-start gap-2"><i class="fa-solid fa-binoculars text-amber-600 mt-1"></i> <strong>Lục Bình Eco-tour Workshop:</strong> Tourists experience harvesting, drying, and DIY decorating their own Biokit.</li>
+        </ul>
+      </div>
+
+      <!-- Fill-ins -->
+      <div class="bg-white p-6 rounded-2xl card-shadow border-t-4 border-water">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="font-display text-lg text-moss-deep">Fill-ins</h3>
+          <span class="text-xs bg-water/10 text-water px-2 py-1 rounded-full font-semibold">Low Impact · Low Effort</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink/70">
+          <li class="flex items-start gap-2"><i class="fa-solid fa-gift text-water mt-1"></i> <strong>Free Giveaway at Tours:</strong> Give small Biokit samples as a takeaway souvenir for current tour guests to take home and grow.</li>
+        </ul>
+      </div>
+
+      <!-- Thankless Tasks -->
+      <div class="bg-white p-6 rounded-2xl card-shadow border-t-4 border-terracotta">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="font-display text-lg text-moss-deep">Thankless Tasks</h3>
+          <span class="text-xs bg-terracotta/10 text-terracotta px-2 py-1 rounded-full font-semibold">Low Impact · High Effort</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink/70">
+          <li class="flex items-start gap-2"><i class="fa-solid fa-ban text-terracotta mt-1"></i> <strong>Direct B2C on TikTok Shop:</strong> Requires daily livestreaming, packing individual orders, handling CS. Violates Co-op's operational constraints. <em>(Discarded)</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PROTOTYPE -->
+<section class="py-20 px-6 md:px-16 max-w-6xl mx-auto reveal relative">
+  <div class="text-center mb-12">
+    <div class="inline-block bg-water text-white p-3 rounded-full mb-4">
+      <i class="fa-solid fa-flask text-2xl"></i>
+    </div>
+    <div class="text-water font-semibold uppercase tracking-widest text-xs mb-3">Step 04</div>
+    <h2 class="font-display text-3xl md:text-4xl text-moss-deep font-light">Prototype</h2>
+    <p class="text-sm text-ink/60 mt-2 max-w-xl mx-auto">Building low-fidelity models to test the "Quick Wins" and "Major Projects".</p>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="bg-white p-6 rounded-3xl card-shadow">
+      <div class="text-amber-600 text-3xl mb-4"><i class="fa-solid fa-seedling"></i></div>
+      <h3 class="font-display text-xl text-moss-deep mb-3">1. Product (R&D)</h3>
+      <p class="text-sm text-ink/70">Water hyacinth tablet (viên nén) mixed with the right nutrient ratio for plants (e.g., Pothos). Placed in a matte-black coconut shell for high aesthetic contrast on a desk.</p>
+    </div>
+    <div class="bg-white p-6 rounded-3xl card-shadow">
+      <div class="text-amber-600 text-3xl mb-4"><i class="fa-solid fa-box"></i></div>
+      <h3 class="font-display text-xl text-moss-deep mb-3">2. Packaging & UGC Loop</h3>
+      <p class="text-sm text-ink/70">Premium Kraft drawer box. QR code on the lid: <em>"Unbox your new desk companion! Tag @LacDia to claim a mystery gift at the [Name] Market Fair!"</em></p>
+    </div>
+    <div class="bg-white p-6 rounded-3xl card-shadow">
+      <div class="text-amber-600 text-3xl mb-4"><i class="fa-solid fa-file-powerpoint"></i></div>
+      <h3 class="font-display text-xl text-moss-deep mb-3">3. B2B Collateral</h3>
+      <p class="text-sm text-ink/70">A 1-page B2B Pitch Deck for HR managers: "The Triple-Impact ESG Artifact: Welcome your new employees with a gift that cleans Mekong rivers and supports farmers."</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TEST -->
+<section class="py-20 px-6 md:px-16 bg-moss-deep text-cream reveal relative">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+      <div class="inline-block bg-amber-400 text-moss-deep p-3 rounded-full mb-4">
+        <i class="fa-solid fa-vial-circle-check text-2xl"></i>
+      </div>
+      <div class="font-semibold uppercase tracking-widest text-xs mb-3" style="color: #fbbf24;">Step 05</div>
+      <h2 class="font-display text-3xl md:text-4xl font-light">Test</h2>
+      <p class="text-sm text-cream/60 mt-2 max-w-xl mx-auto">Validating the prototypes in the real world to measure Desirability, Feasibility, and Finance.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-cream/10 backdrop-blur p-6 rounded-2xl border border-cream/20">
+        <h3 class="font-display text-xl text-amber-300 mb-3">Test 1: Market Fair (Quick-Win)</h3>
+        <p class="text-sm text-cream/80 mb-3">Set up a booth at a local fair. Place the Biokit next to the best-selling wine.</p>
+        <div class="bg-cream/5 p-3 rounded-lg">
+          <strong class="text-amber-300 text-xs uppercase tracking-wide">Metric:</strong>
+          <p class="text-xs text-cream/70 mt-1">How many units sell? What price are people willing to pay? (Value-based pricing test).</p>
+        </div>
+      </div>
+      <div class="bg-cream/10 backdrop-blur p-6 rounded-2xl border border-cream/20">
+        <h3 class="font-display text-xl text-amber-300 mb-3">Test 2: B2B Pilot (The Loop)</h3>
+        <p class="text-sm text-cream/80 mb-3">Deliver 50 units to a company's new hires as a welcome gift.</p>
+        <div class="bg-cream/5 p-3 rounded-lg">
+          <strong class="text-amber-300 text-xs uppercase tracking-wide">Metric:</strong>
+          <p class="text-xs text-cream/70 mt-1">Do employees scan the QR and post TikToks? Does it drive foot traffic to the market fair?</p>
+        </div>
+      </div>
+      <div class="bg-cream/10 backdrop-blur p-6 rounded-2xl border border-cream/20">
+        <h3 class="font-display text-xl text-amber-300 mb-3">Test 3: Tour Workshop</h3>
+        <p class="text-sm text-cream/80 mb-3">Integrate a 30-minute "DIY Biokit" session into one existing eco-tour.</p>
+        <div class="bg-cream/5 p-3 rounded-lg">
+          <strong class="text-amber-300 text-xs uppercase tracking-wide">Metric:</strong>
+          <p class="text-xs text-cream/70 mt-1">Do tourists engage with the activity? Does it increase their emotional connection to the product?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 text-center">
+      <div class="inline-block bg-cream/10 border border-amber-300/40 px-8 py-4 rounded-full">
+        <span class="text-amber-300 font-semibold text-sm"><i class="fa-solid fa-circle-check mr-2"></i>Success Criteria (Finance):</span>
+        <span class="text-cream/80 text-sm">B2B pilot margin covers the 100k/day wage for hyacinth harvesters & TikTok UGC generates >5,000 organic views without paid ads.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-12 text-center">
+  <p class="text-sm text-ink/50">SIC 2026 · Biokit Commercialization Strategy</p>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('in');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
